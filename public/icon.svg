@@ -2,10 +2,12 @@
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#34d399"/>
-      <stop offset="1" stop-color="#06b6d4"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#6366f1"/>
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="14" fill="#05070d"/>
-  <path d="M32 10 14 17v12c0 11 7.5 20 18 25 10.5-5 18-14 18-25V17L32 10Z" fill="none" stroke="url(#g)" stroke-width="3"/>
-  <path d="m24 31 6 6 11-11" fill="none" stroke="url(#g)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect width="64" height="64" rx="15" fill="url(#g)"/>
+  <path d="M32 10 15 17v11c0 10.6 6.9 19.4 17 24 10.1-4.6 17-13.4 17-24V17L32 10Z" fill="#04060b"/>
+  <circle cx="32" cy="28.6" r="5.6" fill="url(#g)"/>
+  <path d="M32 33.6c-1.8 1.5-2.9 3.7-2.9 6.2V45h5.8v-5.2c0-2.5-1.1-4.7-2.9-6.2Z" fill="url(#g)"/>
 </svg>

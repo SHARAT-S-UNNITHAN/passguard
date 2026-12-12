@@ -1,3 +1,4 @@
+import About from "@/components/About";
 import PasswordChecker from "@/components/PasswordChecker";
 import {
   ArrowRight,
@@ -9,6 +10,7 @@ import {
   Hash,
   Lock,
   ShieldCheck,
+  ShieldKeyhole,
   Sparkles,
   Zap,
 } from "@/components/icons";
@@ -63,7 +65,7 @@ function Header() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 sm:px-8">
         <a href="#" className="flex items-center gap-2.5">
           <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-emerald-400 to-cyan-500 text-slate-950 shadow-lg shadow-emerald-500/20">
-            <ShieldCheck className="h-5 w-5" />
+            <ShieldKeyhole className="h-5 w-5" />
           </span>
           <span className="text-base font-semibold tracking-tight text-white">
             PassGuard
@@ -82,6 +84,9 @@ function Header() {
           </a>
           <a href="#privacy" className="transition hover:text-white">
             Privacy
+          </a>
+          <a href="#about" className="transition hover:text-white">
+            About
           </a>
         </nav>
 
@@ -342,7 +347,7 @@ function Footer() {
           <div className="max-w-sm">
             <div className="flex items-center gap-2.5">
               <span className="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-emerald-400 to-cyan-500 text-slate-950">
-                <ShieldCheck className="h-5 w-5" />
+                <ShieldKeyhole className="h-5 w-5" />
               </span>
               <span className="text-base font-semibold tracking-tight text-white">
                 PassGuard
@@ -373,6 +378,11 @@ function Footer() {
                 <li>
                   <a href="#privacy" className="transition hover:text-white">
                     Privacy
+                  </a>
+                </li>
+                <li>
+                  <a href="#about" className="transition hover:text-white">
+                    About me
                   </a>
                 </li>
               </ul>
@@ -470,6 +480,7 @@ export default function Home() {
         <Features />
         <HowItWorks />
         <Privacy />
+        <About />
         <Cta />
       </main>
       <Footer />

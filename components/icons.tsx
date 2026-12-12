@@ -189,6 +189,62 @@ export function Github(props: IconProps) {
   );
 }
 
+export function ShieldKeyhole(props: IconProps) {
+  return (
+    <svg {...strokeProps} {...props}>
+      <path d="M12 3 5 6v5c0 4.6 2.9 8.2 7 10 4.1-1.8 7-5.4 7-10V6l-7-3Z" />
+      <circle cx="12" cy="10.4" r="2.1" />
+      <path d="M12 12.5v3.7" />
+    </svg>
+  );
+}
+
+export function Star(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+      <path d="m12 2.6 2.9 5.88 6.49.94-4.7 4.58 1.11 6.46L12 17.4l-5.8 3.06 1.1-6.46-4.69-4.58 6.5-.94L12 2.6Z" />
+    </svg>
+  );
+}
+
+export function MapPin(props: IconProps) {
+  return (
+    <svg {...strokeProps} {...props}>
+      <path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z" />
+      <circle cx="12" cy="10" r="3" />
+    </svg>
+  );
+}
+
+export function ExternalLink(props: IconProps) {
+  return (
+    <svg {...strokeProps} {...props}>
+      <path d="M14 4h6v6" />
+      <path d="M20 4 10 14" />
+      <path d="M19 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5" />
+    </svg>
+  );
+}
+
+export function FolderGit2(props: IconProps) {
+  return (
+    <svg {...strokeProps} {...props}>
+      <path d="M4 20h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 4.9A2 2 0 0 0 7.93 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2Z" />
+      <circle cx="12" cy="13" r="2" />
+      <path d="M14 13h3" />
+      <path d="M12 15v3" />
+    </svg>
+  );
+}
+
+export function Linkedin(props: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" {...props}>
+      <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6.5 0H13v1.7h.05c.49-.9 1.69-1.85 3.48-1.85 3.72 0 4.4 2.37 4.4 5.46V21h-4v-5.6c0-1.34-.03-3.06-1.9-3.06-1.9 0-2.19 1.45-2.19 2.96V21h-4V9Z" />
+    </svg>
+  );
+}
+
 export function CheckCircle(props: IconProps) {
   return (
     <svg {...strokeProps} {...props}>

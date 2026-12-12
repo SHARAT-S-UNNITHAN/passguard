@@ -136,7 +136,24 @@ async function main() {
     await browser.close();
   }
 
-  // 5. Mobile layout.
+  // 5. About section.
+  {
+    const browser = await launchBrowser();
+    const page = await browser.newPage({
+      viewport: { width: 1440, height: 1000 },
+      deviceScaleFactor: 1.5,
+    });
+    await page.goto(`${BASE_URL}/#about`, { waitUntil: "load" });
+    await page.waitForTimeout(1_200);
+    await page.locator("#about").screenshot({
+      path: `${OUT_DIR}/about.png`,
+      animations: "disabled",
+    });
+    console.log(`Captured about -> ${OUT_DIR}/about.png`);
+    await browser.close();
+  }
+
+  // 6. Mobile layout.
   {
     const browser = await launchBrowser();
     const context = await browser.newContext({

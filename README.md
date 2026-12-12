@@ -243,6 +243,18 @@ Errors: `400` invalid prefix, `429` rate limited, `502` upstream unavailable.
 - [ ] Optional email breach check via HIBP account API (requires API key)
 - [ ] Localized feedback strings
 
+## 👤 About the builder
+
+<p align="center">
+  <img src="docs/screenshots/about.png" alt="About Sharat S Unnithan and his featured repositories" width="100%" />
+</p>
+
+PassGuard is designed and built by **[Sharat S Unnithan](https://github.com/SHARAT-S-UNNITHAN)** —
+a final-year BCA student from Kerala, India, focused on cybersecurity, OSINT, and
+web development. Explore more of his work on
+[GitHub](https://github.com/SHARAT-S-UNNITHAN) and
+[LinkedIn](https://www.linkedin.com/in/sharat-s-unnithan-b363852a7/).
+
 ## 🙌 Credits
 
 - **Designed & built by [Sharat S Unnithan](https://github.com/SHARAT-S-UNNITHAN)**
